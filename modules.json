@@ -58,6 +58,11 @@
         "title": "Immunotranscriptomic Landscape of Pediatric Extracranial Solid Tumors",
         "id": "ccdi-cbio-content-dataset-9",
         "path": "datasets/dataset_9.md"
+      },
+      {
+        "title": "UCSF Pediatric Malignancies (phs002430)",
+        "id": "ccdi-cbio-content-dataset-10",
+        "path": "datasets/dataset_10.md"
       }
   ],
   "releases": {
